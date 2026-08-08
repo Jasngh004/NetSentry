@@ -1,0 +1,24 @@
+devices:
+  - name: edge-router-01
+    host: 10.10.1.1
+    vendor: cisco_ios
+    golden_config:
+      max_bandwidth_mbps: 1000
+      bgp_neighbors: 2
+      redundancy_path: primary
+
+  - name: edge-router-02
+    host: 10.10.1.2
+    vendor: cisco_ios
+    golden_config:
+      max_bandwidth_mbps: 1000
+      bgp_neighbors: 2
+      redundancy_path: secondary
+
+  - name: core-switch-01
+    host: 10.10.2.1
+    vendor: ciena
+    golden_config:
+      max_bandwidth_mbps: 10000
+      bgp_neighbors: 4
+      redundancy_path: primary
